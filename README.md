@@ -1,6 +1,6 @@
 HSJ: Learn Web Development Basics
 Project Description
-HSJ is a simple and interactive web application designed to help users learn the basics of HTML, CSS, and JavaScript. The home page includes buttons for each of these technologies, and clicking on any button will take the user to a page dedicated to teaching that specific language, complete with tutorials and examples.
+Hsj is a simple and interactive web application designed to help users learn the basics of HTML, CSS, and JavaScript. The home page includes buttons for each of these technologies, and clicking on any button will take the user to a page dedicated to teaching that specific language, complete with tutorials and examples.
 
 This project aims to simplify the learning process for beginners by providing a clean, responsive interface and practical examples for each language.
 
