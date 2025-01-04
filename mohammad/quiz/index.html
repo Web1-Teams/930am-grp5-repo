@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h2>JavaScript Quiz</h2>
+        
+        <!-- Question 1 -->
+        <div class="question">
+            <p>What is the result of 2 + "2"?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">22</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">4</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">NaN</button>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+            <p>Which operator is used for strict equality comparison in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">==</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">===</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">!=</button>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+            <p>What is the correct way to declare a variable in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">variable x = 5</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">let x = 5</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">const x => 5</button>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question">
+            <p>Which of the following is NOT a data type in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">String</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">Boolean</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">UndefinedType</button>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question">
+            <p>Which keyword is used to create a constant variable in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">const</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">let</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">var</button>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question">
+            <p>Which method is used to add an element to the end of an array in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">shift()</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">push()</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">pop()</button>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="question">
+            <p>Which function is used to parse a string and return a floating point number in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">parseInt()</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">parseFloat()</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">toFixed()</button>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="question">
+            <p>What will be the output of `typeof null` in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">object</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">null</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">undefined</button>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="question">
+            <p>Which of the following is NOT a looping structure in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">for</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">while</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">repeat</button>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="question">
+            <p>How do you call a function in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">functionName()</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">call functionName()</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">functionName[]</button>
+        </div>
+
+        <!-- Question 11 -->
+        <div class="question">
+            <p>What is the output of `3 + 2 + "7"` in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">12</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">57</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">NaN</button>
+        </div>
+
+        <!-- Question 12 -->
+        <div class="question">
+            <p>Which statement is used to terminate a loop in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">exit</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">break</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">continue</button>
+        </div>
+
+        <!-- Question 13 -->
+        <div class="question">
+            <p>What does NaN stand for in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">Not a Number</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">Number a Not</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">Null and Not</button>
+        </div>
+
+        <!-- Question 14 -->
+        <div class="question">
+            <p>Which operator is used for assignment in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">==</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">=</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">===</button>
+        </div>
+
+        <!-- Question 15 -->
+        <div class="question">
+            <p>Which of the following is a JavaScript framework?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">jQuery</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">Angular</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">JSON</button>
+        </div>
+
+        <!-- Question 16 -->
+        <div class="question">
+            <p>Which of the following is used to define a block of code in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">[]</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">{}</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">()</button>
+        </div>
+
+        <!-- Question 17 -->
+        <div class="question">
+            <p>What will the following code return: `Boolean("false")`?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">false</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">true</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">undefined</button>
+        </div>
+
+        <!-- Question 18 -->
+        <div class="question">
+            <p>What is the purpose of `console.log()` in JavaScript?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">To log errors</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">To log messages</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">To log events</button>
+        </div>
+
+        <!-- Question 19 -->
+        <div class="question">
+            <p>Which event is fired when a user clicks on an HTML element?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">onload</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">onclick</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">onchange</button>
+        </div>
+
+        <!-- Question 20 -->
+        <div class="question">
+            <p>Which of the following is NOT a valid JavaScript variable name?</p>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">myVar</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'incorrect')">_myVar</button>
+            <button class="answer-btn" onclick="checkAnswer(this, 'correct')">2myVar</button>
+        </div>
+
+        <button class="submit-btn" onclick="submitQuiz()">Submit Quiz</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
