@@ -40,7 +40,7 @@ Install Dependencies:
 npm install
 Run the Project:
 
-sql
+
 
 npm start
 Watch the Video Demo Below:
