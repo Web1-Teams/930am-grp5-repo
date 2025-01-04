@@ -46,7 +46,7 @@ Run the Project:
 npm start
 
 Watch the Video Demo Below:
-Watch the video on Google Drive
+[Watch the video on Google Drive](https://drive.google.com/file/d/1g4kP_CVy_akYVjDAOuTWLrVMl6Emnbc0/view?usp=sharing)
 
 GitHub Task Management
 Figma and Trello were not used for this project. Instead, GitHub was used for task management.
