@@ -47,5 +47,7 @@ Run the Project:
 
 npm start
 ------------------
-Watch the video in the link below
+Watch the video in the link below :
 https://www.loom.com/share/bbe80596bd0e4a378b3fa7776c1dd21d?sid=3c8bd0f4-c877-4d64-b864-74729c4d2c0f
+
+Figma and Trello were not used for this project. Instead, GitHub was used for task management.
