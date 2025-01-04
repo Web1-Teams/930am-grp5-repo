@@ -28,21 +28,21 @@ Clone the Repository: Open Git Bash or Terminal and run the following command:
 
 
 bash
-نسخ الكود
+
 git clone https://github.com/Web1-Teams/930am-grp5-repo.git
 Navigate to the Project Directory:
 
 
-نسخ الكود
+
 cd 930am-grp5-repo
 Install Dependencies:
 
-نسخ الكود
+
 npm install
 Run the Project:
 
 
-نسخ الكود
+
 npm start
 
 Watch the Video Demo Below:
