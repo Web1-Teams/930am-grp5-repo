@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="example.css">
+
+</head>
+<body>
+<h3> 1. Functions and Arrow Functions</h3>
+<h5>Using a Function</h5>
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+        &lt;script&gt;
+            function greet(name) {
+                return "Hello, " + name + "!";
+            }
+            document.getElementById("demo").innerHTML = greet("John");
+        &lt;/script&gt;
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   <h5>Using an Arrow Function</h5>
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;script&gt;
+        const greet = (name) =&gt; `Hello, ${name}!`;
+        document.getElementById("demo").innerHTML = greet("Jane");
+    &lt;/script&gt;
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   <h3>2. Promises and Async/Await</h3>
+   <h5>Using Promises</h5>
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;script&gt;
+        const myPromise = new Promise((resolve, reject) =&gt; {
+            setTimeout(() =&gt; resolve("Promise Resolved!"), 2000);
+        });
+        myPromise.then((message) =&gt; document.getElementById("demo").innerHTML = message);
+    &lt;/script&gt;
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   <h5>Using Async/Await</h5>
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;script&gt;
+            async function fetchData() {
+                const response = await new Promise((resolve) =&gt; setTimeout(() =&gt; resolve("Data Loaded!"), 2000));
+                document.getElementById("demo").innerHTML = response;
+            }
+            fetchData();
+        &lt;/script&gt;
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   
+    <h3>3.Classes and Object-Oriented Programming</h3>
+   
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;script&gt;
+            class Car {
+                constructor(name, year) {
+                    this.name = name;
+                    this.year = year;
+                }
+                getDetails() {
+                    return `${this.name} was made in ${this.year}.`;
+                }
+            }
+            const myCar = new Car("Toyota", 2020);
+            document.getElementById("demo").innerHTML = myCar.getDetails();
+        &lt;/script&gt;
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   <h3>4.Working with Arrays</h3>
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;script&gt;
+            const numbers = [1, 2, 3, 4, 5];
+            const squared = numbers.map(num =&gt; num * num);
+            const evenNumbers = numbers.filter(num =&gt; num % 2 === 0);
+            const sum = numbers.reduce((total, num) =&gt; total + num, 0);
+    
+            document.getElementById("demo").innerHTML = `
+                Squared: ${squared.join(", ")}&lt;br&gt;
+                Even Numbers: ${evenNumbers.join(", ")}&lt;br&gt;
+                Sum: ${sum}
+            `;
+        &lt;/script&gt;
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   <h3>5.Fetch API</h3>
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;script&gt;
+        fetch('https://jsonplaceholder.typicode.com/posts/1')
+            .then(response =&gt; response.json())
+            .then(data =&gt; {
+                document.getElementById("demo").innerHTML = `
+                    Title: ${data.title}&lt;br&gt;
+                    Body: ${data.body}
+                `;
+            })
+            .catch(error =&gt; console.error('Error:', error));
+    &lt;/script&gt;
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   
+
+    <h3>6.Destructuring and Spread Operator</h3>
+    <h5>Destructuring</h5>
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;script&gt;
+            const person = { name: "John", age: 30, city: "New York" };
+            const { name, age } = person;
+    
+            document.getElementById("demo").innerHTML = `Name: ${name}, Age: ${age}`;
+        &lt;/script&gt; 
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   <h5>Spread Operator</h5>
+    <div class="code">
+        <pre>
+            &lt;script&gt;
+            const arr1 = [1, 2, 3];
+            const arr2 = [4, 5, 6];
+            const combined = [...arr1, ...arr2];
+    
+            document.getElementById("demo").innerHTML = `Combined Array: ${combined.join(", ")}`;
+        &lt;/script&gt; 
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   
+    <h1>7. Modular Code with Import/Export</h1>
+    <h5>Export Example (In utils.js):</h5>
+    <div class="code">
+        <pre>
+            export function add(a, b) {
+                return a + b;
+            }
+            export const PI = 3.14159;
+            
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   
+    <h5>Import Example (In main file):</h5>
+    <div class="code">
+        <pre>
+            &lt;script type="module"&gt;
+        import { add, PI } from './utils.js';
+        document.getElementById("demo").innerHTML = `Sum: ${add(5, 10)}, PI: ${PI}`;
+    &lt;/script&gt;
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   
+    
+     <h1>8.Event Listeners</h1>
+    <h5>Import Example (In main file):</h5>
+    <div class="code">
+        <pre>
+            &lt;script&gt;
+        document.getElementById("myButton").addEventListener("click", () =&gt; {
+            document.getElementById("demo").innerHTML = "Button Clicked!";
+        });
+    &lt;/script&gt;
+
+    &lt;!-- HTML for button --&gt;
+    &lt;button id="myButton"&gt;Click Me&lt;/button&gt;
+    &lt;p id="demo"&gt;&lt;/p&gt;
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   
+
+<h1>9.Using Local Storage</h1>
+    <h5>Import Example (In main file):</h5>
+    <div class="code">
+        <pre>
+            &lt;script&gt;
+            localStorage.setItem('name', 'John');
+            const name = localStorage.getItem('name');
+            document.getElementById("demo").innerHTML = `Stored Name: ${name}`;
+        &lt;/script&gt;
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   
+    
+
+</body>
+</html>
+    
+
+    
