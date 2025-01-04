@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="example.css">
+
+</head>
+<body>
+
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;!DOCTYPE html&gt;
+            &lt;html lang="en"&gt;
+            &lt;head&gt;
+                &lt;meta charset="UTF-8"&gt;
+                &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                &lt;title&gt;CSS Grid Example&lt;/title&gt;
+                &lt;style&gt;
+                    .grid-container {
+                        display: grid;
+                        grid-template-columns: repeat(3, 1fr);
+                        gap: 20px;
+                        padding: 20px;
+                    }
+                    .grid-item {
+                        background-color: lightcoral;
+                        text-align: center;
+                        padding: 20px;
+                        border-radius: 5px;
+                    }
+                    @media (max-width: 600px) {
+                        .grid-container {
+                            grid-template-columns: 1fr;
+                        }
+                    }
+                &lt;/style&gt;
+            &lt;/head&gt;
+            &lt;body&gt;
+                &lt;div class="grid-container"&gt;
+                    &lt;div class="grid-item"&gt;Item 1&lt;/div&gt;
+                    &lt;div class="grid-item"&gt;Item 2&lt;/div&gt;
+                    &lt;div class="grid-item"&gt;Item 3&lt;/div&gt;
+                    &lt;div class="grid-item"&gt;Item 4&lt;/div&gt;
+                    &lt;div class="grid-item"&gt;Item 5&lt;/div&gt;
+                    &lt;div class="grid-item"&gt;Item 6&lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/body&gt;
+            &lt;/html&gt;
+            
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;CSS Transform Example&lt;/title&gt;
+    &lt;style&gt;
+        .box {
+            width: 150px;
+            height: 150px;
+            background-color: lightblue;
+            text-align: center;
+            line-height: 150px;
+            transition: transform 0.3s ease;
+        }
+        .box:hover {
+            transform: rotate(45deg);
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="box"&gt;Hover me&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+
+            
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;!DOCTYPE html&gt;
+            &lt;html lang="en"&gt;
+            &lt;head&gt;
+                &lt;meta charset="UTF-8"&gt;
+                &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                &lt;title&gt;Gradient Animation&lt;/title&gt;
+                &lt;style&gt;
+                    @keyframes gradient {
+                        0% {
+                            background: linear-gradient(to right, #ff7e5f, #feb47b);
+                        }
+                        50% {
+                            background: linear-gradient(to right, #6a11cb, #2575fc);
+                        }
+                        100% {
+                            background: linear-gradient(to right, #ff7e5f, #feb47b);
+                        }
+                    }
+                    body {
+                        height: 100vh;
+                        margin: 0;
+                        animation: gradient 5s ease infinite;
+                    }
+                &lt;/style&gt;
+            &lt;/head&gt;
+            &lt;body&gt;&lt;/body&gt;
+            &lt;/html&gt;
+            
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Clip Path Example&lt;/title&gt;
+    &lt;style&gt;
+        .circle {
+            width: 200px;
+            height: 200px;
+            background-color: lightgreen;
+            clip-path: circle(50%);
+            margin: 50px auto;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="circle"&gt;&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+    <h1>Example :</h1>
+    <div class="code">
+        <pre>
+            &lt;!DOCTYPE html&gt;
+            &lt;html lang="en"&gt;
+            &lt;head&gt;
+                &lt;meta charset="UTF-8"&gt;
+                &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                &lt;title&gt;Z-Index and Positioning&lt;/title&gt;
+                &lt;style&gt;
+                    .box1 {
+                        width: 200px;
+                        height: 200px;
+                        background-color: lightcoral;
+                        position: absolute;
+                        top: 50px;
+                        left: 50px;
+                        z-index: 2;
+                    }
+                    .box2 {
+                        width: 200px;
+                        height: 200px;
+                        background-color: lightblue;
+                        position: absolute;
+                        top: 100px;
+                        left: 100px;
+                        z-index: 1;
+                    }
+                &lt;/style&gt;
+            &lt;/head&gt;
+            &lt;body&gt;
+                &lt;div class="box1"&gt;&lt;/div&gt;
+                &lt;div class="box2"&gt;&lt;/div&gt;
+            &lt;/body&gt;
+            &lt;/html&gt;
+            
+        </pre>
+    </div>
+    <button class="btn-primary" onclick="location.href='comp.html';"> go the compiler</button>
+   
+</body>
+</html>
+    
+
+    
